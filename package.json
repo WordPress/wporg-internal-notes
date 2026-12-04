@@ -7,7 +7,7 @@
 	"private": true,
 	"dependencies": {},
 	"devDependencies": {
-		"@wordpress/env": "^4.1.1"
+		"@wordpress/env": "^12.3.0"
 	},
 	"scripts": {
 		"initial-setup": "npm install && composer install && npm run update-configs",
