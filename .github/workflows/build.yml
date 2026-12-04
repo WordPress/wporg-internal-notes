@@ -12,10 +12,11 @@ jobs:
       - name: git-checkout
         uses: actions/checkout@v2
 
-      - name: Use Node.js 16.x
-        uses: actions/setup-node@v2-beta
+      - name: Use Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
-          node-version: 16.x
+          node-version-file: ".nvmrc"
+          cache: "npm"
 
       - name: Install all dependencies
         run: npm ci && composer install && npm run update-configs
