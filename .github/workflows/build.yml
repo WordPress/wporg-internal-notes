@@ -18,10 +18,10 @@ jobs:
           node-version: 16.x
 
       - name: Install all dependencies
-        run: yarn run initial-setup
+        run: npm ci && composer install && npm run update-configs
 
       - name: Build
-        run: yarn workspaces run build
+        run: npm run build --workspaces
 
       - name: Remove Source files
         run: |

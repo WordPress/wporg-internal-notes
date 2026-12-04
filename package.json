@@ -10,7 +10,7 @@
 		"@wordpress/env": "^4.1.1"
 	},
 	"scripts": {
-		"initial-setup": "yarn && composer install && yarn run update-configs",
+		"initial-setup": "npm install && composer install && npm run update-configs",
 		"update-configs": "TEXTDOMAIN=wporg composer exec update-configs",
 		"format:php": "composer run format",
 		"lint:php": "composer run lint",
