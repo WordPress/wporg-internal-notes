@@ -22,25 +22,24 @@ You can also specify only certain change events to log. See `logging_enabled()` 
 
 * Docker
 * Node/npm
-* Yarn
 * Composer
 
 ### Setup
 
-1. Set up repo dependencies: `yarn run initial-setup`
-1. Start up and provision the environment: `yarn run env`
-1. Build the assets: `yarn workspaces run build`. The plugin won't function until this step is done.
+1. Set up repo dependencies: `npm run initial-setup`
+1. Start up and provision the environment: `npm run env`
+1. Build the assets: `npm run build --workspaces`. The plugin won’t function until this step is done.
 1. Visit site at `localhost:8888`
 1. Log in with username `admin` and password `password`
 
 ### Environment management
 
-These must be run in the project's root folder, _not_ in theme/plugin subfolders.
+These must be run in the project’s root folder, _not_ in theme/plugin subfolders.
 
-* Stop the environment: `yarn run env:stop` or `yarn run wp-env stop`
-* Restart the environment: `yarn run env` or `yarn run wp-env start`
+* Stop the environment: `npm run env:stop` or `npx wp-env stop`
+* Restart the environment: `npm run env` or `npx wp-env start`
 
 ### Asset management
 
-* Build all assets once: `yarn workspaces run build`
-* Rebuild all assets on change: `yarn workspaces run start`
+* Build all assets once: `npm run build --workspaces`
+* Rebuild all assets on change: `npm run start --workspaces`
